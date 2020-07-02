@@ -1,5 +1,3 @@
-# User Guide
-
 This is a basic guide on how to use Radeon Software Slimmer. The `About` tab shows the version you are running and links to the GitHub repository to access documentation, downloads and source code. At the right side of the title bar are options to switch to `Light` or `Dark` theme. It defaults to your system settings for applications.
 
 ## Troubleshooting
