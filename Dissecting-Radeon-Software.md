@@ -1,10 +1,8 @@
-# Dissecting Radeon Software
-
 This page will go over the various components of Radeon Software and attempt to explain what they do, how they work and how to remove or disable it.
 
 ## Disclaimer
 
-Without inside knowlege from AMD, some information here is probably inaccurate (not on purpose). It makes a guess in some cases based on experimentation and shared community information.
+Without inside knowledge from AMD, some information here is probably inaccurate (not on purpose). It makes a guess in some cases based on experimentation and shared community information.
 
 ## Installer
 
