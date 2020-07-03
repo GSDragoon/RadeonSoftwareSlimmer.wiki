@@ -126,7 +126,7 @@ Some entries are hidden from Programs and Features in the Control Panel. Uninsta
   * `VkCache` - Vulkan shader cache
   * `Radeonsoftware\cache` - QT browser cache for main Radeon Software application
   * `RadeonInstaller\cache` - Cache files for the installer (such as image advertisements?).
-* `C:\Users\[username]\AppData\LocalLow\AMD
+* `C:\Users\[username]\AppData\LocalLow\AMD`
   * `DxCache` - DirectX shader cache
   * `GLCache` - OpenGL shader cache
   * `VkCache` - Vulkan shader cache
