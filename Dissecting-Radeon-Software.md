@@ -115,9 +115,9 @@ Some entries are hidden from Programs and Features in the Control Panel. Uninsta
 
 (Assuming default paths)
 
-* C:\AMD
+* `C:\AMD`
   * Where installer temp files are extracted to by default. Use by AMD GPU and chipset drivers.
-* C:\Windows\System32\AMD
+* `C:\Windows\System32\AMD`
   * Diagnostics logging, useful to AMD. Probably from AMD Log and/or Crash Defender Service.
   * Captured by AMD Log, User Experience Program and/or Crash Defender Service?
 * `C:\Users\[username]\AppData\Local\AMD`
