@@ -3,7 +3,7 @@
 * `amdow.exe`
   * Radeon Settings: Desktop Display
   * Provides desktop and game overlay functionality?
-* AMDRSSrcExt.exr
+* `AMDRSSrcExt.exe`
   * Radeon Settings: Source Extension
   * Overlay support when also using Steam's in-game overlay?
   * Runs when loading Steam, even when the Steam overlay is disabled.
