@@ -1,8 +1,11 @@
 * [User Guide](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/User-Guide)
 
 * Pre Install
-  * asdf
-  * asdf
+  * [Installer](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Installer-Packages)
+  * [Packages](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Packages)
+  * [Installer Scheduled Tasks](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Installer-Scheduled-Tasks)
+  * [ccc2_install With Display Drivers](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/ccc2_install-With-Display-Drivers)
+
 * Post Install
   * [Host Services](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Host-Services)
   * [Scheduled Tasks](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Scheduled-Tasks)
