@@ -1,3 +1,5 @@
+* [User Guide](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/User-Guide)
+
 * Pre Install
   * asdf
   * asdf
