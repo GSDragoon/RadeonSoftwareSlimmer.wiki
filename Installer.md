@@ -1,0 +1,1 @@
+The installer doesn't natively allow for any customization or installing of only select components. Minimal install and customizing features are features that can be [voted for](https://www.feedback.amd.com/se/5A1E27D22A047D9F).
