@@ -1,12 +1,6 @@
 Welcome to the Radeon Software Slimmer wiki!
 
 
-## Disclaimer
-
-Without inside knowledge from AMD, some information here is probably inaccurate (not on purpose). It makes a guess in some cases based on experimentation and shared community information.
-
-***
-
 * [User Guide](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/User-Guide)
 
 * Pre Install
