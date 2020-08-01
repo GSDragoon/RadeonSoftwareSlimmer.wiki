@@ -1,21 +1,56 @@
-System devices are listed under `System Devices` in the Device Manager (devices.msc) and in the registry under `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\`. `Start` value of `4` is disabled.
+System devices are listed under in the Device Manager (devices.msc) and in the registry under `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\`. `Start` value of `4` is disabled.
 
 * System Devices
-  * amdfendr
-    * AMD Crash Defender Driver
-    * Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool.
-  * amdlog
-    * For diagnostics logging, to help AMD with troubleshooting?
-    * Probably works with AMD Log Utility NT service.
-  * AMDXE
-    * AMD Link Xinput Emulation driver (AMDXE), which will improve compatibility with current and future games. This gets installed the first time game streaming starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager.
-    * Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1)
+  * Critical Device Drivers
+    * amdkmdag
+      * Main display driver
+      * Not shown in Radeon Software Slimmer to remove.
+    * amdkmpfd
+      * AMD PCI Root Bus Lower Filter
+      * Not shown in Radeon Software Slimmer to remove.
+  * Audio
+    * AtiHDAudioService
+      * AMD High Definition Audio Device
+      * Provides audio to devices connected to the GPU's display port and/or HDMI interfaces.
+    * amdacpbus
+      * AMD Audio CoProcessor DSP
+    * AMDAfdAudioService
+      * AMD AFD Audio Function Driver
+      * Wave or Topology Microphone
+    * AMDHDAudBusService
+      * AMD High Definition Audio Bus
+    * amdi2stdmafd
+      * AMD Function Driver for I2STDM Controller
+    * AMDSoundWireAudioService
+      * AMD Sound Wire Audio
+      * Stream audio from your PC to an Android device
+      * http://georgielabs.net/
+  * Logging and Diagnostics
+    * amdfendr
+      * AMD Crash Defender Driver
+      * Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool.
+    * amdlog
+      * For diagnostics logging, to help AMD with troubleshooting?
+      * Probably works with AMD Log Utility NT service.
+    * AMDXE
+      * AMD Link Xinput Emulation driver (AMDXE), which will improve compatibility with current and future games. This gets installed the first time game streaming starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager.
+      * Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1)
+  * Radeon Pro Software only
+    * amducsi
+      * AMD UCM-UCSI Device
+      * Radeon Pro Software only
+      * Probably a [USB Type-C Connector System Software Interface (UCSI) driver](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/ucsi)
+    * SSGService
+      * Radeon Pro SSG, WDF SSG, AMD SSG Controller, SSG Service
+      * For [Radeon Pro SSG Graphics](https://www.amd.com/en/products/professional-graphics/radeon-pro-ssg)?
+      * Related to Radeon Pro Solid State Graphics (SSG) Storage, which controls multiple M.2 slots for NVMe drives. Provides additional video memory.
 
 * NT Services
   * AMD Crash Defender Service
     * `C:\WINDOWS\system32\amdfendrsr.exe`
     * Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool.
   * AMD External Events Utility
+    * amdgpuv
     * `C:\WINDOWS\System32\DriverStore\FileRepository\*.inf_amd64_*\*\atiesrxx.exe`
     * Does what?
   * AMD Log Utility
