@@ -4,13 +4,13 @@ Registry keys under
 
 Some entries are hidden from Programs and Features in the Control Panel. Uninstaller utilities can let you see these as well.
 
-* `AMD Software`
+* AMD Software
   * Main installer entry
   * Not hidden
-* `AMD Settings`
+* AMD Settings
   * Radeon Settings component?
   * Hidden
-* `AMD WVR64`
+* AMD WVR64
   * AMD GO OpenVR Driver
   * Hidden
   * Installs even if you don't have a VR device
