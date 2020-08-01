@@ -11,8 +11,8 @@ Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the
 * AMD COMPUTE
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /AUTOUPDATEIN`
 * AMDDVRAnalytics
- * DVR = ReLive, So Telemetry for ReLive?
- * Runs 'C:\Program Files\AMD\WU-CCC2\ccc2_install\Support64\AMDWUTD.exe'
+  * DVR = ReLive, So Telemetry for ReLive?
+  * Runs 'C:\Program Files\AMD\WU-CCC2\ccc2_install\Support64\AMDWUTD.exe'
 * AMDInstallLauncher
   * Installs AMD User Experience Program services
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /InstallAUEP`
