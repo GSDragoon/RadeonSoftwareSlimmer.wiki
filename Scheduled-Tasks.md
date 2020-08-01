@@ -12,7 +12,7 @@ Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /AUTOUPDATEIN`
 * AMDDVRAnalytics
   * DVR = ReLive, So Telemetry for ReLive?
-  * Runs 'C:\Program Files\AMD\WU-CCC2\ccc2_install\Support64\AMDWUTD.exe'
+  * Runs `C:\Program Files\AMD\WU-CCC2\ccc2_install\Support64\AMDWUTD.exe`
 * AMDInstallLauncher
   * Installs AMD User Experience Program services
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /InstallAUEP`
@@ -33,10 +33,10 @@ Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe -UpdateCurrentUser`
 * StartCN
   * Starts Radeon Software
-  * Runs `"C:\Program Files\AMD\CNext\CNext\cncmd.exe" startwithdelay`
+  * Runs `C:\Program Files\AMD\CNext\CNext\cncmd.exe startwithdelay`
 * StartCNBM?
   * What is this benchmark?
-  * Runs `"C:\Program Files\AMD\CNext\CNext\cncmd.exe" benchmark`
+  * Runs `C:\Program Files\AMD\CNext\CNext\cncmd.exe benchmark`
 * StartDVR
   * Starts Host Services and/or Relive?
   * Runs `C:\Program Files\AMD\CNext\CNext\RSServCmd.exe`
