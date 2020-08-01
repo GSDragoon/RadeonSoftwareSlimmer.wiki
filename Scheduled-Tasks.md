@@ -1,3 +1,13 @@
+## Pre Install
+
+XML files used to define Scheduled Tasks are in the Config folder. See [Task Scheduler Schema](https://docs.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-schema) for more information about these files. The two important values in these are Enabled and Hidden. Setting Enabled to false will still install them, but in theory prevent them from running. These don't work as well as one would hope either.
+
+## Post Install
+
+Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the root folder. Some are hidden. You can view hidden tasks by `View -> Show Hidden Taks` on the right pane.  To disable, right click and click on `Disable`. They do not have useful descriptions and it's not clear what they do based on the command it runs as the action.
+
+***
+
 * AMD COMPUTE
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /AUTOUPDATEIN`
 * AMDDVRAnalytics
@@ -30,12 +40,3 @@
 * StartDVR
   * Starts Host Services and/or Relive?
   * Runs `C:\Program Files\AMD\CNext\CNext\RSServCmd.exe`
-
-
-## Pre Install
-
-XML files used to define Scheduled Tasks are in the Config folder. See [Task Scheduler Schema](https://docs.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-schema) for more information about these files. The two important values in these are Enabled and Hidden. Setting Enabled to false will still install them, but in theory prevent them from running. These don't work as well as one would hope either.
-
-## Post Install
-
-Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the root folder. Some are hidden. You can view hidden tasks by `View -> Show Hidden Taks` on the right pane.  To disable, right click and click on `Disable`. They do not have useful descriptions and it's not clear what they do based on the command it runs as the action.
