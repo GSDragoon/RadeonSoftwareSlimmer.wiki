@@ -9,6 +9,10 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
     * amdkmpfd
       * AMD PCI Root Bus Lower Filter
       * Not shown in Radeon Software Slimmer to remove.
+  * AMDRadeonsettings
+    * Version Pairing for [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) Applets
+    * Future use for UWP Radeon Settings App?
+    * Found in driver 27.20.1028.6 from Windows Insider Dev Channel. Dated as July 17, 2020 and first available on July 31st.
   * Audio
     * AtiHDAudioService
       * AMD HDMI Audio Driver
@@ -50,10 +54,6 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * Radeon Pro SSG, WDF SSG, AMD SSG Controller, SSG Service
       * For [Radeon Pro SSG Graphics](https://www.amd.com/en/products/professional-graphics/radeon-pro-ssg)?
       * Related to Radeon Pro Solid State Graphics (SSG) Storage, which controls multiple M.2 slots for NVMe drives. Provides additional video memory.
-  * AMDRadeonsettings
-    * Version Pairing for [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) Applets
-    * Future use for UWP Radeon Settings App?
-    * Found in driver 27.20.1028.6 from Windows Insider Dev Channel. Dated as July 17, 2020 and first available on July 31st.
 
 * NT Services
   * AMD Crash Defender Service
