@@ -10,8 +10,8 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * AMD PCI Root Bus Lower Filter
       * Not shown in Radeon Software Slimmer to remove.
   * AMDRadeonsettings
-    * Version Pairing for [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) Applets
-    * Future use for UWP Radeon Settings App?
+    * Version Pairing for UWP Applets
+    * Future use for [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) Radeon Settings App?
     * Found in driver 27.20.1028.6 from Windows Insider Dev Channel. Dated as July 17, 2020 and first available on July 31st.
   * Audio
     * AtiHDAudioService
