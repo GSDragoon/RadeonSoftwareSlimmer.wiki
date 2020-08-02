@@ -10,6 +10,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * AMD PCI Root Bus Lower Filter
       * Not shown in Radeon Software Slimmer to remove.
   * AMDRadeonsettings
+    * UWPPaie.inf
     * AMD-UWP Version Control
     * Version Pairing for UWP Applets
     * Future use for [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) Radeon Settings App?
