@@ -42,7 +42,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * AMD Crash Defender Driver
       * Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool.
     * amdlog
-      * For diagnostics logging, to help AMD with troubleshooting?
+      * Previous name for amdfendr (Crash Defender Driver)
       * Probably works with AMD Log Utility NT service.
     * AMDXE
       * AMD Link Xinput Emulation driver (AMDXE), which will improve compatibility with current and future games. This gets installed the first time game streaming starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager.
@@ -66,7 +66,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
     * `C:\WINDOWS\System32\DriverStore\FileRepository\*.inf_amd64_*\*\atiesrxx.exe`
     * Does what?
   * AMD Log Utility
-    * For diagnostics logging, to help AMD with troubleshooting?
+    * Previous name for the Crash Defender Service.
     * Probably works with amdlog system device.
   * AUEPLauncher
     * Service for [AMD’s User Experience Program](https://www.amd.com/en/corporate/amd-user-experience), which is used to collect information that will help them improve the products and services.
