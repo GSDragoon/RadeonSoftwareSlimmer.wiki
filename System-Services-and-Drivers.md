@@ -64,7 +64,8 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
   * AMD External Events Utility
     * amdgpuv
     * `C:\WINDOWS\System32\DriverStore\FileRepository\*.inf_amd64_*\*\atiesrxx.exe`
-    * Does what?
+    * > At least one of the things it does, is related to freesync. Freesync will not work if you end this process, I'm not sure what it's role is but there must be some sort of monitoring of the system to detect when games enter fullscreen mode for instance. Since freesync shouldn't be active on the desktop, it is repeatedly engaged and disengaged when you alt-tab, etc. It is also probably involved in engaging/disengaging other features like chill, FRTC, anti-lag, etc., but that's just speculation. [BrainMuncher
+](https://www.reddit.com/r/Amd/comments/ijhzz0/radeon_software_slimmer_was_updated_100beta6/g3fo3yk/)
   * AMD Log Utility
     * Previous name for the Crash Defender Service.
     * Probably works with amdlog system device.
