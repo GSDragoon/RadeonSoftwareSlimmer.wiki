@@ -18,3 +18,6 @@ Some entries are hidden from Programs and Features in the Control Panel. Uninsta
 * Branding64
   * Part of the main Radeon Settings component?
   * Hidden
+* AMD Radeon USB LED Application
+  * Controls LED on RDNA2/NAVI20 cards?
+  * Hidden
