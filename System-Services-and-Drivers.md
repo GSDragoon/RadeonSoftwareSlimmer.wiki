@@ -61,6 +61,9 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * AMD Radeon USB LED
       * Controls LED on RX 6800 XT?
       * Introduced with 20.11.2, first public RDNA2 drivers
+    * amducsi
+      * Service/driver for USB-C on RDNA2/NAVI20 cards?
+      * Same a what's in pro enterprise drivers?
 * NT Services
   * AMD Crash Defender Service
     * `C:\WINDOWS\system32\amdfendrsr.exe`
