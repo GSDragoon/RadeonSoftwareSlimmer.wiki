@@ -22,8 +22,6 @@ Lastly, click the button to start the installer.
 
 Post Install modifies the system after Radeon Software has already been installed. To start, click the load/refresh button to load the components that are installed on your system.
 
-Radeon Software Host Services is a set of processes that run in the background and provide various functionality. The parent process is AMDRSServ.exe and can spawn multiple child processes. What this all does is not completely known, but does provide things like overlays, hotkeys, instant replay, recording and more. Unticking Enabled will rename an executable that is used to load these processes, preventing them from starting up. Re-enabling it will undo the rename, allowing it to run again.
-
 Windows Scheduled Tasks can be Enabled or Disabled.
 
 System Services are system drivers or NT Services that get installed with Radeon Software. You can change the start mode to disable these. Be _very careful_ with what you change here as an improper startmode could cause your OS to fail to boot.
