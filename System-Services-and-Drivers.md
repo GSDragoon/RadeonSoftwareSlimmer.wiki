@@ -47,23 +47,21 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
     * AMDXE
       * AMD Link Xinput Emulation driver (AMDXE), which will improve compatibility with current and future games. This gets installed the first time game streaming starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager.
       * Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1)
-  * Radeon Pro Software only
+  * Other
     * amducsi
       * AMD UCM-UCSI Device
-      * Radeon Pro Software only
-      * Probably a [USB Type-C Connector System Software Interface (UCSI) driver](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/ucsi)
-    * SSGService
-      * Radeon Pro SSG, WDF SSG, AMD SSG Controller, SSG Service
-      * For [Radeon Pro SSG Graphics](https://www.amd.com/en/products/professional-graphics/radeon-pro-ssg)?
-      * Related to Radeon Pro Solid State Graphics (SSG) Storage, which controls multiple M.2 slots for NVMe drives. Provides additional video memory.
+      * Service/driver for USB-C on RDNA2/NAVI20 and professional cards?
+      * A [USB Type-C Connector System Software Interface (UCSI) driver](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/ucsi)
   * RDNA2/NAVI20
     * amdusbledfd
       * AMD Radeon USB LED
       * Controls LED on RX 6800 XT?
       * Introduced with 20.11.2, first public RDNA2 drivers
-    * amducsi
-      * Service/driver for USB-C on RDNA2/NAVI20 cards?
-      * Same a what's in pro enterprise drivers?
+  * Radeon Pro Software only
+    * SSGService
+      * Radeon Pro SSG, WDF SSG, AMD SSG Controller, SSG Service
+      * For [Radeon Pro SSG Graphics](https://www.amd.com/en/products/professional-graphics/radeon-pro-ssg)?
+      * Related to Radeon Pro Solid State Graphics (SSG) Storage, which controls multiple M.2 slots for NVMe drives. Provides additional video memory.
 * NT Services
   * AMD Crash Defender Service
     * `C:\WINDOWS\system32\amdfendrsr.exe`
