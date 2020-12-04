@@ -50,7 +50,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
   * Other
     * amducsi
       * AMD UCM-UCSI Device
-      * Service/driver for USB-C on RDNA2/NAVI20 and professional cards?
+      * Driver for USB-C on RDNA2/NAVI20 and professional cards
       * A [USB Type-C Connector System Software Interface (UCSI) driver](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/ucsi)
   * RDNA2/NAVI20
     * amdusbledfd
