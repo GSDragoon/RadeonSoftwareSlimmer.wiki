@@ -32,11 +32,11 @@ Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the
   * More AMD Link stuff specific to the current user
   * Runs `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe -UpdateCurrentUser`
 * StartCN
-  * Starts Radeon Software
+  * Starts Radeon Software and [Host Services](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Host-Services)
   * Runs `C:\Program Files\AMD\CNext\CNext\cncmd.exe startwithdelay`
 * StartCNBM?
   * What is this benchmark?
   * Runs `C:\Program Files\AMD\CNext\CNext\cncmd.exe benchmark`
 * StartDVR
-  * Starts Host Services and/or Relive?
+  * Starts [Host Services](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Host-Services)
   * Runs `C:\Program Files\AMD\CNext\CNext\RSServCmd.exe`
