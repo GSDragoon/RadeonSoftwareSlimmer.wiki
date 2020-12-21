@@ -4,8 +4,8 @@ Radeon Software and it's Host Services processes are run in startup, despite wha
 | :----------- | :---------- | :------ |
 | RadeonSoftware.exe| Radeon Software: Host Application | Main process for Radeon Software. Is used to display the main UI and tray icon. Communicates with Host Services processes. Probably does a lot more. |
 | AMDRSServ.exe | Radeon Settings: Host Service | Main process that handles in-game overlays and recording functionality. |
-| amdow.exe | Radeon Settings: Desktop Overlay | Provides desktop overlay and recording functionality? |
-| AMDRSSrcExt.exe | Radeon Settings: Source Extension | Provides overlay support when using Steam Overlay too? |
+| amdow.exe | Radeon Settings: Desktop Overlay | Provides desktop overlay and recording functionality. |
+| AMDRSSrcExt.exe | Radeon Settings: Source Extension | Provides overlay support when using Steam Overlay. |
 
 
 ### Radeon Software: Command Line Interface (cncmd.exe)
