@@ -5,6 +5,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
     * amdkmdag & amdwddmg
       * AMD Display Driver
       * Main display driver
+      * Changed to amdwddmg with driver 21.4.1
       * Not shown in Radeon Software Slimmer to remove.
     * amdkmpfd
       * AMD PCI Root Bus Lower Filter
@@ -40,6 +41,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
     * AMDSAFD
       * AMD Streaming Audio Driver
       * Used with AMD Link to stream audio to another device
+      * New with driver 21.4.1
   * Logging and Diagnostics
     * amdfendr
       * AMD Crash Defender Driver
