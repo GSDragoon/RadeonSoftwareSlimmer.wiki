@@ -2,7 +2,7 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
 
 * System Devices
   * Critical Device Drivers
-    * amdkmdag
+    * amdkmdag & amdwddmg
       * AMD Display Driver
       * Main display driver
       * Not shown in Radeon Software Slimmer to remove.
@@ -37,6 +37,9 @@ System devices are listed under in the Device Manager (devices.msc) and in the r
       * AMD Sound Wire Audio
       * Stream audio from your PC to an Android device
       * http://georgielabs.net/
+    * AMDSAFD
+      * AMD Streaming Audio Driver
+      * Used with AMD Link to stream audio to another device
   * Logging and Diagnostics
     * amdfendr
       * AMD Crash Defender Driver
