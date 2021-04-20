@@ -16,7 +16,8 @@ Run `taskschd.msc` to open Task Scheduler. AMD scheduled tasks are listed in the
 | AMDInstallUEP | `C:\Program Files\AMD\InstallUEP\AMDInstallUEP.exe` | Installs AMD User Experience Program? |
 | AMD UWP Launcher | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /LaunchUWPApp` | |
 | AMD Link Driver | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe -AMDLinkUpdate` | Does something related to AMD Link |
-| AMDRelauncher | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /AUTOUPDATEIN` | |
+| AMDRelauncher | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe /AUTOUPDATEIN` | Relaunches installer after a clean install reboot? |
+| AMDRyzenMasterSDKTask | `C:\Program Files\AMD\CNext\CNext\cpumetricsserver.exe` | Provides data for Ryzen CPUs with monitoring functionality |
 | AMD Updater | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe -AMDLinkUpdate` | |
 | ModifyLinkUpdate | `C:\Program Files\AMD\CIM\Bin64\InstallManagerApp.exe -UpdateCurrentUser` | More AMD Link stuff specific to the current user |
 | StartCN | `C:\Program Files\AMD\CNext\CNext\cncmd.exe startwithdelay` | Starts Radeon Software and [Host Services](https://github.com/GSDragoon/RadeonSoftwareSlimmer/wiki/Host-Services) |
