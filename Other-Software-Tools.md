@@ -1,4 +1,4 @@
-There are some other tools that can be used for slimming down your system that are similar to functionality that Radeon Software Slimmer provides. Some users may find them useful.
+There are some other tools that can be used for slimming down your system that are similar to functionality that Radeon Software Slimmer provides. Some users may find them useful. This is not a paid or sponsored list.
 
 ### Autoruns
 
