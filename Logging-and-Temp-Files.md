@@ -5,16 +5,20 @@
 * `C:\Program Files\AMD\CIM`
   * `Log` - Log files
   * `Report` - Telemetry reports?
+* `C:\Users\[username]\AppData\Local\AMD_Common`
+  * Driver update information cache files. When Radeon Software checks for driver updates.
 * `C:\Users\[username]\AppData\Local\AMD`
-  * `DxCache` - DirectX shader cache
+  * `Dx9Cache` - DirectX 9 shader cache
+  * `DxCache` - DirectX 10+ shader cache
   * `GLCache` - OpenGL shader cache
   * `VkCache` - Vulkan shader cache
   * `Radeonsoftware\cache` - QT browser cache for main Radeon Software application
   * `RadeonInstaller\cache` - Cache files for the installer (such as image advertisements?).
 * `C:\Users\[username]\AppData\LocalLow\AMD`
-  * `DxCache` - DirectX shader cache
+  * `Dx9Cache` - DirectX 9 shader cache
+  * `DxCache` - DirectX 10+ shader cache
   * `GLCache` - OpenGL shader cache
   * `VkCache` - Vulkan shader cache
 * `C:\Windows\System32\AMD`
-  * Diagnostics logging, useful to AMD. Probably from AMD Log and/or Crash Defender Service.
-  * Captured by AMD Log, User Experience Program and/or Crash Defender Service?
+  * Diagnostics logging, useful to AMD.
+  * Captured by AMD Log/Crash Defender Service
