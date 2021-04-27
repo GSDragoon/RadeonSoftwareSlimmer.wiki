@@ -16,5 +16,10 @@ https://github.com/lostindark/DriverStoreExplorer
 
 Allows for viewing and removing of installer entries. Includes hidden installers and registry cleanup.
 
-
 https://github.com/Klocman/Bulk-Crap-Uninstaller
+
+### Display Driver Uninstaller
+
+Uninstalls display drivers and removes files or registry keys that are not always removed during the normal uninstall process.
+
+https://www.wagnardsoft.com/display-driver-uninstaller-ddu-
