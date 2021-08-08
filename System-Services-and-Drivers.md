@@ -16,6 +16,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | AMDSoundWireAudioService | AMD SOUNDWIRE Filter driver, AMD Sound Wire Audio | Stream audio from your PC to an Android device, http://georgielabs.net/ |
 | AMDSAFD | AMD Streaming Audio Driver | Used with AMD Link to stream audio to another device. New with driver 21.4.1. |
 | amdfendr, amdlog | AMD Crash Defender Driver | Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool. |
+| amdfendrmgr | AMD Crash Defender Manager Driver | Manages the Crash Defender services |
 | AMDXE | AMD Link Xinput Emulation driver (AMDXE) | This starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager. Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1) |
 | amducsi | AMD UCM-UCSI Device | Driver for USB-C on RDNA2/NAVI20 and professional cards. A [USB Type-C Connector System Software Interface (UCSI) driver](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/ucsi)
 | amdusbledfd | AMD Radeon USB LED | Controls LED on reference RX 6800 XT and 6900 XT cards. Introduced with 20.11.2, first public RDNA2 drivers. |
