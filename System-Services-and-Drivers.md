@@ -11,6 +11,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | AtiHDAudioService | AMD HDMI Audio Driver, AMD High Definition Audio Device | AMD High Definition Audio Device | Provides audio to devices connected to the GPU's display port and/or HDMI interfaces. |
 | amdacpbus | AMD Audio CoProcessor Bus Driver | Driver for AMD Audio Coprocessor Bus |
 | AMDAfdAudioService | AMD AFD Audio Function Driver | Wave or Topology Microphone |
+| AMDAcpBtAudioService | AMD Audio CoProcessor Bluetooth Audio filter driver | New Bluetooth drivers in 22.3.1 (probably for AMD Link enhancements) HFP (Hands Free Profile) and A2DP (Advanced Audio Distribution Profile) speaker/headset devices |
 | AMDHDAudBusService | AMD High Definition Audio Bus | |
 | amdi2stdmafd | AMD I2STDMA filter driver | AMD Function Driver for I2STDM Controller |
 | AMDSoundWireAudioService | AMD SOUNDWIRE Filter driver, AMD Sound Wire Audio | Stream audio from your PC to an Android device, http://georgielabs.net/ |
