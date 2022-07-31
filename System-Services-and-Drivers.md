@@ -7,7 +7,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | Name | Description | Purpose/Additional Information |
 | :--- | :-------- | :---------- |
 | amdkmdag, amdwddmg | AMD Display Driver | Main display driver for GPU. Changed to amdwddmg in 21.4.1. |
-| amdkmpfd | AMD PCI Root Bus Lower Filter. Installed if Above 4G decode/Resizable Bar is enabled in BIOS. Required for Smart Access Memory. | |
+| amdkmpfd | AMD PCI Root Bus Lower Filter. | Installed if Above 4G decode/Resizable Bar is enabled in BIOS. Required for Smart Access Memory. Installing/uninstalling causes flicking and devices (such as USB devices) to disconnect and reconnect. |
 | AtiHDAudioService | AMD HDMI Audio Driver, AMD High Definition Audio Device | AMD High Definition Audio Device | Provides audio to devices connected to the GPU's display port and/or HDMI interfaces. |
 | amdacpbus | AMD Audio CoProcessor Bus Driver | Driver for AMD Audio Coprocessor Bus |
 | AMDAfdAudioService | AMD AFD Audio Function Driver | Wave or Topology Microphone |
