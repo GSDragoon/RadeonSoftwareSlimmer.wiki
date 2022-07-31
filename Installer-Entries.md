@@ -8,7 +8,7 @@ Registry keys under
 | :--- | :-------- | :------ |
 | AMD Software | Visible | Main installer entry |
 | AMD Settings | Hidden | Radeon Settings |
-| AMD DVR64 | Hidden | Overlay, Streaming and other Host Services functionality |
+| AMD DVR64 | Hidden | Overlay, Streaming and other Host Services functionality. Required for bug reports to be successful (despite the tool saying it was successful). |
 | AMD WVR64 | Hidden | AMD GO OpenVR Driver |
 | Branding64 | Hidden | Desktop context menu item? [AMD Community link](https://community.amd.com/t5/drivers-software/amd-settings-branding/td-p/280016) |
 | AMD Radeon USB LED Application | Hidden | Controls LED on reference 6800 XT and 6900 XT cards |
