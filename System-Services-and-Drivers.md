@@ -7,7 +7,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | Name | Description | Purpose/Additional Information |
 | :--- | :-------- | :---------- |
 | amdkmdag, amdwddmg | AMD Display Driver | Main display driver for GPU. Changed to amdwddmg in 21.4.1. |
-| amdkmpfd | AMD PCI Root Bus Lower Filter | |
+| amdkmpfd | AMD PCI Root Bus Lower Filter. Installed if Above 4G decode/Resizable Bar is enabled in BIOS. Required for Smart Access Memory. | |
 | AtiHDAudioService | AMD HDMI Audio Driver, AMD High Definition Audio Device | AMD High Definition Audio Device | Provides audio to devices connected to the GPU's display port and/or HDMI interfaces. |
 | amdacpbus | AMD Audio CoProcessor Bus Driver | Driver for AMD Audio Coprocessor Bus |
 | AMDAfdAudioService | AMD AFD Audio Function Driver | Wave or Topology Microphone |
@@ -15,7 +15,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | AMDHDAudBusService | AMD High Definition Audio Bus | |
 | amdi2stdmafd | AMD I2STDMA filter driver | AMD Function Driver for I2STDM Controller |
 | AMDSoundWireAudioService | AMD SOUNDWIRE Filter driver, AMD Sound Wire Audio | Stream audio from your PC to an Android device, http://georgielabs.net/ |
-| AMDSAFD | AMD Streaming Audio Driver | Used with AMD Link to stream audio to another device. New with driver 21.4.1. |
+| AMDSAFD | AMD Streaming Audio Driver | Used with AMD Link to stream audio to another device. New with driver 21.4.1. Also used for [AMD Noise Suppression](https://www.amd.com/en/technologies/amd-noise-suppression) in [22.7.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-22-7-1). |
 | amdfendr, amdlog | AMD Crash Defender Driver | Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool. |
 | amdfendrmgr | AMD Crash Defender Manager Driver | Manages the Crash Defender services |
 | AMDXE | AMD Link Xinput Emulation driver (AMDXE) | This starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager. Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1) |
