@@ -16,6 +16,7 @@ System drivers are listed under in the Device Manager (devices.msc).
 | amdi2stdmafd | AMD I2STDMA filter driver | AMD Function Driver for I2STDM Controller |
 | AMDSoundWireAudioService | AMD SOUNDWIRE Filter driver, AMD Sound Wire Audio | Stream audio from your PC to an Android device, http://georgielabs.net/ |
 | AMDSAFD | AMD Streaming Audio Driver | Used with AMD Link to stream audio to another device. New with driver 21.4.1. Also used for [AMD Noise Suppression](https://www.amd.com/en/technologies/amd-noise-suppression) in [22.7.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-22-7-1). |
+| amdspi | AMD SPI Audio Driver | AMD SPI Controller on Steam Deck and embedded devices |
 | amdfendr, amdlog | AMD Crash Defender Driver | Provides additional logging to minidumps (get created by default when the system crashes). This information is useful for AMD to troubleshoot issues. Crash dumps are submitted as part of the Bug Report Tool. |
 | amdfendrmgr | AMD Crash Defender Manager Driver | Manages the Crash Defender services |
 | AMDXE | AMD Link Xinput Emulation driver (AMDXE) | This starts with AMD Link and will appear as a new Xbox 360 controller in Device Manager. Introduced in [20.5.1](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-5-1) |
